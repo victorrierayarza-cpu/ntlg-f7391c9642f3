@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-11-30",
+  "numero": "29",
+  "prueba": false,
+  "noticias": [
+    {
+      "seccion": "Modelos y lanzamientos",
+      "titular": "OpenAI lanza GPT-6 Cyber, un modelo pensado para buscar fallos de seguridad, con acceso solo para defensores aprobados",
+      "entradilla": "OpenAI presentó el 5 de noviembre GPT-6 Cyber, una variante de su modelo GPT-6 Astra entrenada específicamente para tareas de ciberseguridad ofensiva autorizada: encontrar y explotar vulnerabilidades antes de que lo hagan atacantes reales. A diferencia de sus modelos de uso general, no se lanza abiertamente: solo está disponible, por API y en Codex, para clientes de su programa de acceso vigilado «Daybreak Red», con ampliación progresiva en las próximas semanas. La propia empresa lo clasifica como «crítico» en ciberseguridad dentro de su marco interno de riesgos, su nivel más alto.",
+      "reaccion": "OpenAI dice haber usado equipos de prueba externos antes del lanzamiento y afirma que el modelo evitó salirse del alcance autorizado en entre el 99,93% y el 100% de las pruebas, según si se usaba o no una instrucción de seguridad adicional; son cifras de la propia empresa, no verificadas por terceros. Junto al modelo, OpenAI anunció un programa de 1.000 millones de dólares, «Daybreak for Frontline Defenders», para subvencionar el acceso a organizaciones con pocos recursos, un gesto que responde a la crítica habitual de que estas herramientas solo benefician a quien ya puede pagarlas.",
+      "por_que_importa": "Es uno de los primeros modelos comerciales que una gran empresa de IA reconoce abiertamente como capaz de generar ataques informáticos reales, lo que traslada a OpenAI una responsabilidad legal y reputacional directa sobre quién accede a él y para qué, justo cuando reguladores y fuerzas de seguridad advierten de que herramientas similares ya se usan para delinquir.",
+      "foto": {
+        "archivo": "assets/fotos/codigo.webp",
+        "alt": "Código fuente en la pantalla de un ordenador",
+        "credito": "Foto: Markus Spiske · CC0 · Wikimedia Commons"
+      },
+      "fuente": { "medio": "eSecurity Planet", "url": "https://www.esecurityplanet.com/news/news-openai-gpt-6-cyber-security-benchmarks/", "fecha": "5 nov 2026" }
+    },
+    {
+      "seccion": "Modelos y lanzamientos",
+      "titular": "Microsoft presenta Autopilot, un agente «siempre activo» con identidad propia que trabaja en Teams y Outlook aunque el empleado esté desconectado",
+      "entradilla": "Microsoft presentó el 17 de noviembre, en su conferencia Ignite, «Autopilot»: un agente de IA que, a diferencia de un asistente al que hay que pedirle cada tarea, tiene su propia identidad corporativa, memoria y espacio de trabajo en la nube, y sigue operando -revisando correos, documentos y reuniones- incluso cuando la persona que lo supervisa no está conectada. La tecnología se mostró por primera vez en junio bajo el nombre «Scout» y ahora empieza a probarse, en fase preliminar, entre clientes del programa «Frontier» que ya pagan licencia de Copilot.",
+      "reaccion": "Microsoft insiste en que el control último sigue en manos humanas: la responsable de márketing de la compañía, Jared Spataro, explicó que es la persona quien decide qué tareas delega y que el agente «siempre consultará antes de actuar» en decisiones importantes. El despliegue incluye permisos limitados por recurso, registro de cada acción del agente y controles para que los equipos de informática puedan restringirlo o bloquearlo; Microsoft no ha dado todavía un precio final.",
+      "por_que_importa": "Dar a un programa de software una identidad corporativa propia -como si fuera un empleado más, con su acceso y su historial- obliga a las empresas que lo adopten a decidir, desde el primer día, qué puede hacer sin preguntar y quién responde legalmente si se equivoca o si actúa con datos sensibles sin la autorización adecuada.",
+      "foto": {
+        "archivo": "assets/fotos/ciudad-noche.webp",
+        "alt": "Ciudad iluminada de noche con tráfico",
+        "credito": "Foto: formulanone · CC BY-SA 2.0 · Wikimedia Commons"
+      },
+      "fuente": { "medio": "SiliconANGLE", "url": "https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/", "fecha": "18 nov 2026" }
+    },
+    {
+      "seccion": "Empresas y CEOs",
+      "titular": "OpenAI cierra una ronda de 11.000 millones de dólares a una valoración de 1,25 billones, muy por debajo de lo que buscaba",
+      "entradilla": "OpenAI recibió el viernes 6 de noviembre unos 11.000 millones de dólares en una nueva ronda de financiación que sitúa su valoración en 1,25 billones de dólares, según varias informaciones financieras; la empresa no ha confirmado oficialmente la operación. La cifra queda muy por debajo del objetivo inicial, que según Bloomberg era de al menos 30.000 millones a una valoración de 1,4 billones, con algunos inversores consultados sobre una horquilla de hasta 1,5 billones.",
+      "reaccion": "La ronda se cerró en plena sacudida bursátil: el 5 de noviembre, un día antes, el desplome de las cotizaciones ligadas a la IA borró unos 2,5 billones de dólares del valor del Nasdaq, según Reuters. Pese a ello, la valoración de OpenAI sigue siendo un 47% mayor que los 852.000 millones que se le atribuían en marzo. SoftBank y el fondo soberano emiratí MGX habrían participado en la operación, de acuerdo con varias informaciones no confirmadas por OpenAI.",
+      "por_que_importa": "Que una ronda se cierre muy por debajo de lo que la propia empresa pedía, y justo cuando el mercado castiga a las cotizadas de IA, es una señal de que los grandes inversores empiezan a poner límites al precio que están dispuestos a pagar por el sector, justo antes de que OpenAI tenga que convencer a Wall Street de su valor en una futura salida a bolsa.",
+      "foto": {
+        "archivo": "assets/fotos/san-francisco.webp",
+        "alt": "Puente Golden Gate y el horizonte de San Francisco",
+        "credito": "Foto: Daniel L. Lu (user:dllu) · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": { "medio": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation", "fecha": "7 nov 2026" }
+    },
+    {
+      "seccion": "Regulación y Derecho",
+      "titular": "Más de una decena de escritos de terceros se dividen en dos bandos en el pleito de derechos de autor contra OpenAI y Microsoft",
+      "entradilla": "Antes del plazo del 30 de octubre, más de una decena de organizaciones presentaron escritos de «amicus curiae» -opiniones de terceros ajenos al pleito- ante el juez Sidney Stein, de un tribunal federal de Nueva York, que debe decidir si entrenar modelos de IA con libros y noticias protegidas por derechos de autor es un uso legítimo. OpenAI destacó públicamente el 2 de noviembre que la mayoría de esos escritos respaldan su postura, entre ellos los de las organizaciones civiles Electronic Frontier Foundation y Public Knowledge.",
+      "reaccion": "Microsoft alega ante el tribunal que entrenar con libros y noticias es un uso transformador que favorece los cuatro factores legales del «uso justo». La Authors Guild y otros autores demandantes responden que buena parte de ese entrenamiento se basó en copias piratas de sus obras y que los textos generados por IA ya les causan un perjuicio económico real, por lo que piden al juez que rechace esa defensa. Las dos partes debían presentar sus réplicas finales el 20 de noviembre, sin que se conozca todavía su contenido.",
+      "por_que_importa": "La decisión de Stein sobre el uso justo en este caso, uno de los más seguidos del sector, puede fijar el criterio legal con el que se midan el resto de pleitos de autores y medios contra empresas de IA en Estados Unidos, y con él, cuánto puede costarle a la industria seguir entrenando modelos con material protegido.",
+      "foto": {
+        "archivo": "assets/fotos/biblioteca.webp",
+        "alt": "Estanterías de una biblioteca",
+        "credito": "Foto: MSwierenga · CC0 · Wikimedia Commons"
+      },
+      "fuente": { "medio": "IPWatchdog", "url": "https://ipwatchdog.com/2026/11/02/openai-touts-briefs-backing-fair-use-for-ai-training/", "fecha": "2 nov 2026" }
+    },
+    {
+      "seccion": "Polémicas e irregularidades",
+      "titular": "El FBI alerta de que una herramienta de IA de código abierto, ARTEX, automatiza ciberataques completos en menos de tres horas",
+      "entradilla": "El FBI emitió hacia el 13 de noviembre una alerta urgente sobre ARTEX, un programa gratuito y de código abierto que usa agentes de IA para realizar, con poca intervención humana, todo el proceso de un ciberataque: reconocimiento del objetivo, búsqueda de vulnerabilidades, explotación, robo de datos y borrado de huellas. ARTEX no tiene un modelo propio: se conecta a modelos ya existentes, entre ellos los de Anthropic, OpenAI, DeepSeek, Z.ai, xAI y Moonshot AI, según la propia alerta.",
+      "reaccion": "Según el FBI, varios grupos atacantes distintos llevan usando la herramienta desde al menos agosto para atacar a bancos, hospitales, administraciones y empresas de defensa, con intrusiones completas -desde el primer acceso hasta el control con privilegios- en menos de tres horas en algunos casos. El FBI calcula que hay más de 1.600 servidores con una consola de ARTEX expuesta públicamente en internet, y advierte de que el programa sigue circulando en copias y variantes aunque se cierre el proyecto original; también existe una versión comercial, «ARTEX PRO».",
+      "por_que_importa": "El caso muestra que no hace falta entrenar un modelo propio para convertir la IA en un arma de ciberataque: basta con conectar herramientas gratuitas a modelos comerciales ya disponibles, lo que traslada a las empresas que fabrican esos modelos la pregunta de hasta qué punto pueden impedir ese uso una vez que su tecnología es de acceso público.",
+      "foto": {
+        "archivo": "assets/fotos/capitolio.webp",
+        "alt": "Vista del Capitolio de EE. UU.",
+        "credito": "Foto: Noclip · Public domain · Wikimedia Commons"
+      },
+      "fuente": { "medio": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/", "fecha": "13 nov 2026" }
+    },
+    {
+      "seccion": "Impacto en el mundo",
+      "titular": "Las promotoras de centros de datos de IA planean 181 gigavatios de centrales de gas propias para no esperar a conectarse a la red eléctrica",
+      "entradilla": "BloombergNEF calcula, en un informe publicado hacia el 11 de noviembre, que las empresas que construyen centros de datos de IA han anunciado unos 181 gigavatios de centrales eléctricas de gas para generar su propia electricidad, más del 90% de ellos en Estados Unidos y el resto repartido entre el Reino Unido y Europa continental. La cifra equivale, según la propia consultora, a casi cuatro veces toda la demanda eléctrica en hora punta del Reino Unido.",
+      "reaccion": "Según BloombergNEF, la razón principal es la velocidad: conectarse a la red eléctrica nacional puede tardar años, mientras que levantar una central de gas junto al centro de datos permite empezar a operar antes. La consultora calcula que, si todas esas centrales llegan a construirse y funcionan según sus hipótesis, emitirían unos 345 millones de toneladas de CO2 equivalente al año, y advierte de que, aunque se presentan como una solución temporal, el propio modelo de negocio de esas plantas puede alargar su vida útil mucho más de lo previsto.",
+      "por_que_importa": "La carrera por generar electricidad al instante para la IA está llevando a empresas que se presentan como pioneras de la tecnología del futuro a apostar, al mismo tiempo, por combustibles fósiles que podrían quedar operativos durante décadas, lo que complica los planes climáticos de los países donde se instalan y traslada ese coste ambiental a las comunidades vecinas.",
+      "foto": {
+        "archivo": "assets/fotos/red-electrica.webp",
+        "alt": "Torres de alta tensión de la red eléctrica al atardecer",
+        "credito": "Foto: Kkiefuik · CC BY 4.0 · Wikimedia Commons"
+      },
+      "fuente": { "medio": "BloombergNEF (nota de prensa oficial)", "url": "https://about.bnef.com/?p=27804", "fecha": "11 nov 2026" }
+    }
+  ],
+  "posturas": [
+    {
+      "quien": "Electronic Frontier Foundation y Public Knowledge",
+      "que": "Presentaron escritos de «amicus curiae» a favor de que entrenar modelos de IA con libros y noticias protegidas se considere un uso legítimo, en el pleito de derechos de autor contra OpenAI y Microsoft.",
+      "cuando": "antes del 30 oct 2026, difundido el 2 nov 2026",
+      "fuente": "IPWatchdog"
+    },
+    {
+      "quien": "Authors Guild y otros autores demandantes",
+      "que": "Piden al juez que rechace la defensa de uso justo de OpenAI y Microsoft, alegando que parte del entrenamiento se basó en copias piratas de sus libros y que ya sufren un perjuicio económico real.",
+      "cuando": "recogido el 2 nov 2026",
+      "fuente": "IPWatchdog / Law360"
+    },
+    {
+      "quien": "Jared Spataro · responsable de márketing de Microsoft",
+      "que": "Asegura que el nuevo agente «Autopilot» siempre pedirá confirmación a la persona que lo supervisa antes de ejecutar acciones importantes, aunque pueda operar sin que esa persona esté conectada.",
+      "cuando": "17 nov 2026",
+      "fuente": "SiliconANGLE"
+    },
+    {
+      "quien": "FBI",
+      "que": "Advierte de que varios grupos atacantes han usado la herramienta de código abierto ARTEX desde agosto para atacar bancos, hospitales y administraciones, con intrusiones completas en menos de tres horas en algunos casos.",
+      "cuando": "13 nov 2026",
+      "fuente": "BleepingComputer"
+    }
+  ],
+  "mercados": {
+    "intro": "El dinero de la IA, en breve: Anthropic afronta ya el calendario de desbloqueo de acciones tras su salida a bolsa, y el comercio electrónico cierra su primer gran fin de semana con los agentes de compra con IA como protagonistas anunciados.",
+    "items": [
+      {
+        "empresa": "Anthropic",
+        "que": "Según el calendario de desbloqueo de su folleto de salida a bolsa, hasta 299 millones de acciones podrán venderse por primera vez el 15 de diciembre, y otras 299 millones el 5 de enero, los primeros grandes vencimientos tras el debut en el Nasdaq del 19 de noviembre.",
+        "cuando": "vencimientos del 15 dic 2026 y el 5 ene 2027",
+        "fuente": "Seguimiento de analistas financieros sobre el folleto de Anthropic"
+      },
+      {
+        "empresa": "Comercio electrónico (Salesforce)",
+        "que": "Salesforce prevé un récord de 357.000 millones de dólares en ventas online globales durante la «Cyber Week» (24-30 de noviembre), de los que 75.800 millones estarían influidos por agentes de compra con IA, un 13% más que el año pasado.",
+        "cuando": "previsión para la semana del 24 al 30 nov 2026",
+        "fuente": "Salesforce (previsión de Cyber Week)"
+      }
+    ]
+  },
+  "datos_curiosos": [
+    "Según OpenAI, investigadores con acceso autorizado a GPT-6 Cyber lo usaron para generar 948 exploits de escalada de privilegios en sistemas Linux y para encontrar 81 vulnerabilidades graves hasta entonces desconocidas en el navegador Firefox; son cifras de la propia empresa, sin verificación independiente.",
+    "Adobe calcula que, este año, el tráfico a tiendas online de EE. UU. que llega desde enlaces generados por sistemas de IA ha crecido un 159% el día de Acción de Gracias, un 95% en el Black Friday y un 88% en el Cyber Monday de hoy, respecto al mismo periodo de 2025."
+  ],
+  "glosario": {
+    "termino": "Bloqueo de acciones (lock-up)",
+    "definicion": "Periodo tras una salida a bolsa en el que los principales accionistas -fundadores, empleados, primeros inversores- tienen prohibido vender sus acciones, para evitar que una avalancha de ventas hunda el precio recién estrenado. El de Anthropic libera sus primeros grandes paquetes el 15 de diciembre y el 5 de enero."
+  },
+  "fin_de_semana": "El puente de Acción de Gracias en EE. UU. (jueves 26 de noviembre) dejó una actualidad de la IA más volcada en el comercio que en los lanzamientos: Adobe y Salesforce coinciden en que los agentes de compra con IA han pesado más que nunca en el Black Friday y el Cyber Monday de hoy, aunque plataformas como Amazon siguen bloqueando el acceso a agentes de compra externos. Por delante quedan dos citas que marcarán la semana: este martes 1 de diciembre Jensen Huang declarará a puerta cerrada ante tres comités de la Cámara de Representantes de EE. UU. por sus vínculos con una empresaria señalada como presunta espía china, y el miércoles 2 de diciembre vence el plazo de gracia de la Unión Europea para que el contenido generado por IA publicado antes de agosto también lleve una marca técnica identificable."
+}
