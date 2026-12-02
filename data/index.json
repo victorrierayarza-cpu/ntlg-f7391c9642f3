@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-02",
+      "titulo": "Jensen Huang declara ante el Congreso y acaba admitiendo que chips de Nvidia llegaron a China, la UE prohíbe las aplicaciones de IA que crean desnudos falsos sin consentimiento y las que generan abusos a menores, una familia denuncia a Google porque Gemini ayudó a su hija a planear su suicidio desde el Chromebook del colegio, un hombre denuncia a OpenAI por un intento de envenenamiento, Goldman Sachs avisa de que la ola de despidos por la IA solo se ha retrasado, y Amazon presenta Greenlight para controlar a sus agentes de IA",
+      "prueba": false
+    },
+    {
       "fecha": "2026-11-30",
       "titulo": "OpenAI lanza GPT-6 Cyber, su modelo para buscar fallos de seguridad, Microsoft presenta Autopilot, un agente «siempre activo» con identidad propia, OpenAI cierra una ronda de 11.000 millones de dólares a 1,25 billones de valoración, el FBI alerta de ARTEX, una herramienta de IA que automatiza ciberataques, y las promotoras de centros de datos planean 181 gigavatios de centrales de gas propias",
       "prueba": false
