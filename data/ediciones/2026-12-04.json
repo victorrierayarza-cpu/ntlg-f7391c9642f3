@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-04",
+  "numero": "31",
+  "prueba": false,
+  "noticias": [
+    {
+      "seccion": "Modelos y lanzamientos",
+      "titular": "Amazon presenta en su conferencia re:Invent «Ergo», un modelo de código abierto de 1,1 billones de parámetros, junto con un nuevo chip pensado para competir con Nvidia",
+      "entradilla": "Amazon anunció el 1 de diciembre, durante su conferencia anual re:Invent en Las Vegas, «Ergo»: un modelo de inteligencia artificial de pesos abiertos, con 1,1 billones de parámetros, pensado para tareas de programación autónoma y flujos de trabajo empresariales de larga duración. Junto a él presentó «Trainium3SR», un nuevo sistema de chips de inferencia que añade memoria de acceso rápido a su procesador Trainium3. Según la propia empresa, combinar ambos permite alcanzar hasta 2.200 tokens de salida por segundo, frente a los más de 400 que logra Trainium3 por sí solo.",
+      "reaccion": "Amazon encuadra el lanzamiento en un giro de su estrategia de IA: en vez de depender solo de modelos de terceros como los de Anthropic u OpenAI, ofrece ahora uno propio y de acceso abierto, a la vez que sigue fabricando su propio chip, con el que busca reducir su dependencia de los procesadores de Nvidia. La compañía no ha publicado todavía una comparación independiente de Ergo frente a otros modelos del mercado.",
+      "por_que_importa": "Que un proveedor de nube como Amazon libere un modelo propio de pesos abiertos, en vez de limitarse a alojar los de otros, cambia el mapa de la competencia en IA: además de vender acceso a modelos ajenos, AWS pasa a competir directamente con ellos, mientras intenta convencer a sus clientes de que su propio chip puede igualar en rendimiento al de Nvidia a menor coste.",
+      "foto": {
+        "archivo": "assets/fotos/data-center.webp",
+        "alt": "Centro de datos con servidores en pasillos iluminados",
+        "credito": "Foto: BalticServers.com · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "VentureBeat",
+        "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+        "fecha": "1 dic 2026"
+      }
+    },
+    {
+      "seccion": "Empresas y CEOs",
+      "titular": "El consejero delegado de Anthropic, Dario Amodei, anuncia que retrasa al menos seis semanas el entrenamiento de su próximo modelo insignia por motivos de seguridad",
+      "entradilla": "En un ensayo publicado hacia el 30 de noviembre, titulado «We Must Pace the Frontier, Part 2», Dario Amodei anunció que Anthropic ha retrasado el preentrenamiento de su próximo modelo de referencia «al menos seis semanas», de noviembre a enero, para dedicar más tiempo a la seguridad de los pesos del modelo y a su alineamiento. Según el propio Amodei, la decisión no responde a ningún incidente de seguridad concreto, y advierte de que el retraso podría alargarse si la empresa no está satisfecha con sus avances en enero.",
+      "reaccion": "Amodei afirma que, durante estas semanas, Anthropic ha trasladado a más de 100 empleados de otras áreas a tareas de alineamiento, seguridad, supervisión y salvaguardas, y que ha corregido miles de fallos de seguridad detectados internamente. La empresa insiste en que no se trata de una pausa en el desarrollo de la IA, sino de frenar el ritmo de las capacidades más avanzadas, y que los modelos Claude ya disponibles no se ven afectados. Varios analistas del sector señalan que esas seis semanas son, mientras tanto, tiempo que ganan competidores como OpenAI o Google.",
+      "por_que_importa": "Es una de las pocas veces en que una gran empresa de IA frena voluntariamente, y por escrito, el ritmo de su propio modelo más avanzado citando razones de seguridad y no de negocio, lo que pone a prueba si el resto del sector sigue su ejemplo o aprovecha la pausa para adelantarse en la carrera comercial.",
+      "foto": {
+        "archivo": "assets/fotos/laboratorio.webp",
+        "alt": "Interior de un laboratorio",
+        "credito": "Foto: Jakub Šlégr · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "VentureBeat",
+        "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+        "fecha": "1 dic 2026"
+      }
+    },
+    {
+      "seccion": "Regulación y Derecho",
+      "titular": "El enviado especial de Bruselas para la IA industrial entrega a Von der Leyen un plan de diez iniciativas para que Europa triplique su peso en la computación mundial de IA antes de 2030",
+      "entradilla": "El danés Jim Hagemann Snabe, enviado especial de la Comisión Europea para la IA industrial, presentó el 30 de noviembre a la presidenta Ursula von der Leyen una hoja de ruta con diez iniciativas -seis centradas en sectores como la industria, la sanidad o la agricultura, y cuatro en la infraestructura tecnológica de base- pensada para que la Unión Europea pase de controlar menos del 5% de la capacidad mundial de computación de IA a un 15% en 2030. El documento propone además desarrollar, con una inversión estimada de unos 23.000 millones de euros, un modelo europeo «cercano a la frontera» tecnológica para 2028.",
+      "reaccion": "La Comisión ha dicho que estudiará las recomendaciones y que Von der Leyen hará balance de los progresos en marzo de 2027. El propio nombramiento de Snabe como enviado especial está siendo investigado por el Defensor del Pueblo Europeo por un posible conflicto de intereses, dado su paso previo por el sector privado; la investigación sigue abierta y no prejuzga ningún resultado.",
+      "por_que_importa": "El plan reconoce, en la práctica, que Europa llega tarde a la carrera de la computación de IA frente a Estados Unidos y China, y traslada la pregunta de si una hoja de ruta con objetivos a cuatro años, sin presupuesto propio todavía aprobado, basta para cerrar una distancia que hoy se mide en multiplicar por tres la capacidad instalada.",
+      "foto": {
+        "archivo": "assets/fotos/parlamento-europeo.webp",
+        "alt": "Hemiciclo del Parlamento Europeo en Estrasburgo",
+        "credito": "Foto: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "EUobserver",
+        "url": "https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint",
+        "fecha": "1 dic 2026"
+      }
+    },
+    {
+      "seccion": "Polémicas e irregularidades",
+      "titular": "SpaceX plantea levantar en Texas un centro de datos de IA alimentado por 4,3 gigavatios de pilas de combustible de gas, una potencia que podría saltarse los límites de contaminación del aire",
+      "entradilla": "Según una solicitud de permiso presentada el 13 de noviembre ante los reguladores de Texas, SpaceX plantea instalar unos 4,3 gigavatios de pilas de combustible de la empresa Bloom Energy, que funcionan con gas natural, para alimentar un centro de datos de inteligencia artificial de 444 acres cerca de Brownsville, destinado a entrenar un modelo propio para su futura red de satélites «Starmind». La instalación se suma a otras 35 turbinas de gas, de unos 750 megavatios en total, ya permitidas en el mismo recinto.",
+      "reaccion": "Según TechCrunch, las emisiones combinadas de las pilas de combustible y las turbinas superarían el umbral de 250 toneladas anuales que la normativa federal usa para clasificar una instalación como «fuente principal» de contaminación, sujeta a controles más estrictos; el permiso se apoya en una interpretación legal todavía no resuelta sobre cómo debe contarse esa cifra. Ni SpaceX ni Bloom Energy han confirmado públicamente los detalles del proyecto recogidos en la documentación.",
+      "por_que_importa": "El caso ilustra hasta qué punto la prisa por poner en marcha cuanto antes un centro de datos de IA -evitando la lenta conexión a la red eléctrica- puede llevar a una empresa a apurar los márgenes de la normativa ambiental, y traslada a los reguladores de Texas la decisión de si ese margen es legal o un resquicio que conviene cerrar.",
+      "foto": {
+        "archivo": "assets/fotos/red-electrica.webp",
+        "alt": "Torres de alta tensión de la red eléctrica al atardecer",
+        "credito": "Foto: Kkiefuik · CC BY 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+        "fecha": "1 dic 2026"
+      }
+    },
+    {
+      "seccion": "Impacto en el mundo",
+      "titular": "El diccionario Oxford elige «slopaganda» -una mezcla de «slop» y «propaganda»- como su palabra del año 2026, por la avalancha de propaganda barata generada con IA",
+      "entradilla": "Oxford University Press anunció el 1 de diciembre que «slopaganda» es su palabra del año 2026. El término, que mezcla «slop» (contenido de baja calidad hecho con IA) y «propaganda», se define como la propaganda de baja calidad producida con inteligencia artificial generativa y distribuida masivamente en internet, sobre todo en redes sociales. Según la propia editorial, su frecuencia de uso ha crecido un 1.300% en el último año, y superó en una votación pública a otras tres palabras finalistas: «doomerism», «microdrama» y «post-literate».",
+      "reaccion": "Oxford recuerda que la palabra es mucho más antigua que la IA generativa: documenta un primer uso en una revista de 1925, donde se empleaba para describir los cotilleos de Hollywood. La editorial vincula la elección con sus palabras del año anteriores, «brain rot» en 2024 y «rage bait» en 2025, como parte de una misma tendencia hacia términos que describen el deterioro del contenido en internet.",
+      "por_que_importa": "Que un diccionario de referencia necesite acuñar y popularizar una palabra para nombrar la propaganda hecha con IA es un indicio, más cultural que técnico, de hasta qué punto esa clase de contenido se ha vuelto ya lo bastante común como para que el público general necesite hablar de ella.",
+      "foto": {
+        "archivo": "assets/fotos/biblioteca.webp",
+        "alt": "Estanterías de una biblioteca",
+        "credito": "Foto: MSwierenga · CC0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "The Next Web",
+        "url": "https://thenextweb.com/news/slopaganda-oxford-word-of-the-year-2026",
+        "fecha": "1 dic 2026"
+      }
+    },
+    {
+      "seccion": "Modelos y lanzamientos",
+      "titular": "Anthropic publica una investigación sobre un algoritmo cuántico teórico que debilitaría -sin llegar a romper hoy- el principal estándar de cifrado poscuántico",
+      "entradilla": "Anthropic publicó hacia el 1 de diciembre cuatro artículos de investigación, elaborados con la ayuda de modelos Claude todavía no publicados, que describen un algoritmo cuántico dirigido contra las matemáticas que sustentan ML-KEM y ML-DSA, los estándares de cifrado poscuántico del organismo estadounidense NIST (antes conocidos como CRYSTALS-Kyber y Dilithium). Según la propia Anthropic, el hallazgo es puramente teórico: la mejora de velocidad que describe solo aparece en claves mucho más grandes que las que se usan hoy, y ni siquiera un ordenador cuántico capaz de 2 elevado a 1.000 operaciones bastaría para aplicarlo contra el tamaño de clave real de ML-KEM-512.",
+      "reaccion": "El criptógrafo Chris Peikert, de la Universidad de Michigan, señaló que el ataque exigiría un ordenador cuántico «perfectamente eficiente» y de un tamaño que no existe hoy ni se espera a corto plazo. La propia Anthropic sigue considerando ML-KEM y ML-DSA entre los esquemas de clave pública más sólidos que existen, aunque dice que el hallazgo reduce algo su confianza a largo plazo en la criptografía basada en retículos, y recomienda seguir migrando hacia esquemas poscuánticos híbridos.",
+      "por_que_importa": "El caso muestra que los propios modelos de IA empiezan a usarse para poner a prueba los cimientos matemáticos de la seguridad digital del futuro, y aunque esta vez el resultado es tranquilizador, adelanta el tipo de aviso -teórico hoy, quizá práctico dentro de años- al que gobiernos y empresas tendrán que aprender a responder sin caer ni en la alarma ni en la complacencia.",
+      "foto": {
+        "archivo": "assets/fotos/codigo.webp",
+        "alt": "Código fuente en la pantalla de un ordenador",
+        "credito": "Foto: Markus Spiske · CC0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+        "fecha": "1 dic 2026"
+      }
+    }
+  ],
+  "posturas": [
+    {
+      "quien": "Dario Amodei · consejero delegado de Anthropic",
+      "que": "Anunció que retrasa «al menos seis semanas» el entrenamiento de su próximo modelo de referencia, de noviembre a enero, para reforzar la seguridad y el alineamiento, y advirtió de que el retraso podría alargarse.",
+      "cuando": "30 nov 2026",
+      "fuente": "VentureBeat"
+    },
+    {
+      "quien": "Jim Hagemann Snabe · enviado especial de la Comisión Europea para la IA industrial",
+      "que": "Entregó a Ursula von der Leyen una hoja de ruta de diez iniciativas para que la UE pase de menos del 5% a un 15% de la capacidad mundial de computación de IA en 2030.",
+      "cuando": "30 nov 2026",
+      "fuente": "EUobserver"
+    },
+    {
+      "quien": "Defensor del Pueblo Europeo",
+      "que": "Investiga si el nombramiento de Snabe como enviado especial de IA implica un conflicto de intereses por su trayectoria previa en el sector privado; la investigación sigue abierta, sin confirmar ninguna conclusión.",
+      "cuando": "recogido el 1 dic 2026",
+      "fuente": "EUobserver"
+    },
+    {
+      "quien": "Chris Peikert · criptógrafo de la Universidad de Michigan",
+      "que": "Dijo que el ataque cuántico teórico de Anthropic contra el cifrado ML-KEM exigiría un ordenador cuántico «perfectamente eficiente» y a una escala que hoy no existe.",
+      "cuando": "1 dic 2026",
+      "fuente": "Cobertura de prensa especializada (TechTarget / Al Jazeera)"
+    }
+  ],
+  "mercados": {
+    "intro": "El dinero de la IA, en breve: las acciones de Bloom Energy se dispararon por su papel en el nuevo proyecto de centro de datos de SpaceX, mientras Nvidia sigue lejos de su máximo histórico de octubre en plena resaca por el caso Jensen Huang.",
+    "items": [
+      {
+        "empresa": "Bloom Energy",
+        "que": "Sus acciones subieron en torno a un 17-18% tras conocerse que SpaceX pretende usar sus pilas de combustible de gas para alimentar su proyecto de centro de datos de IA en Texas.",
+        "cuando": "1 dic 2026",
+        "fuente": "IBTimes UK (citando a Bloomberg)"
+      },
+      {
+        "empresa": "Nvidia",
+        "que": "Cerró el 30 de noviembre con una subida del 1,37%, hasta 152,55 dólares, aunque el valor sigue en torno a un 34% por debajo de su máximo histórico de octubre, en plena investigación sobre los vínculos de su expresidente Jensen Huang con una presunta espía china.",
+        "cuando": "30 nov 2026",
+        "fuente": "The Standard (Hong Kong) / agencias"
+      }
+    ]
+  },
+  "datos_curiosos": [
+    "El carbón y el gas natural cubren hoy alrededor del 60% del suministro eléctrico físico que necesitan los centros de datos de IA en todo el mundo, según la Agencia Internacional de la Energía.",
+    "La temporada de resultados de los fabricantes de chips de IA sigue esta semana: Marvell presentó los suyos el 1 de diciembre, y Broadcom y Micron lo harán el 9 y el 17, en plena resaca bursátil tras las caídas de noviembre."
+  ],
+  "glosario": {
+    "termino": "Criptografía poscuántica",
+    "definicion": "Conjunto de algoritmos de cifrado diseñados para resistir los ataques de un futuro ordenador cuántico suficientemente potente, a diferencia de sistemas actuales como el RSA. Estándares como ML-KEM (antes CRYSTALS-Kyber) ya los usan agencias y empresas como preparación, aunque ese ordenador cuántico capaz de romperlos todavía no existe."
+  }
+}

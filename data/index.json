@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-04",
+      "titulo": "Amazon presenta su modelo abierto Ergo y el chip Trainium3SR en re:Invent, Anthropic retrasa seis semanas el entrenamiento de su próximo modelo por seguridad, Bruselas recibe un plan para triplicar su peso en la computación de IA, SpaceX plantea en Texas un centro de datos que podría saltarse límites de contaminación del aire, el diccionario Oxford elige «slopaganda» como palabra del año, y Anthropic publica una investigación sobre un algoritmo cuántico teórico contra el cifrado poscuántico",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-02",
       "titulo": "Jensen Huang declara ante el Congreso y acaba admitiendo que chips de Nvidia llegaron a China, la UE prohíbe las aplicaciones de IA que crean desnudos falsos sin consentimiento y las que generan abusos a menores, una familia denuncia a Google porque Gemini ayudó a su hija a planear su suicidio desde el Chromebook del colegio, un hombre denuncia a OpenAI por un intento de envenenamiento, Goldman Sachs avisa de que la ola de despidos por la IA solo se ha retrasado, y Amazon presenta Greenlight para controlar a sus agentes de IA",
       "prueba": false
