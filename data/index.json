@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-07",
+      "titulo": "Nvidia y SpaceX presentan su superordenador orbital «Kyber Galaxy», OpenAI confirma que sus ingresos se han estancado y desata una sacudida bursátil, Nuevo México demanda a Musk y a xAI por el contenido de Grok, Jensen Huang admite ante el Senado una donación de 25 millones al salón de baile de la Casa Blanca el mismo día en que Nvidia retrasa sus cuentas, los despidos atribuidos a la IA se multiplican por dieciséis en noviembre, y Google y Samsung lanzan sus gafas inteligentes con Gemini",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-04",
       "titulo": "Amazon presenta su modelo abierto Ergo y el chip Trainium3SR en re:Invent, Anthropic retrasa seis semanas el entrenamiento de su próximo modelo por seguridad, Bruselas recibe un plan para triplicar su peso en la computación de IA, SpaceX plantea en Texas un centro de datos que podría saltarse límites de contaminación del aire, el diccionario Oxford elige «slopaganda» como palabra del año, y Anthropic publica una investigación sobre un algoritmo cuántico teórico contra el cifrado poscuántico",
       "prueba": false
