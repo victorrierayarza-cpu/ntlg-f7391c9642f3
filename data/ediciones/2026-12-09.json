@@ -1,0 +1,160 @@
+{
+  "fecha": "2026-12-09",
+  "numero": "33",
+  "prueba": false,
+  "noticias": [
+    {
+      "seccion": "Empresas y CEOs",
+      "titular": "Amazon refuerza en su conferencia re:Invent su alianza con OpenAI, centrada en ciberseguridad, y con Anthropic, a la que suma centros de IA locales para Gobiernos y banca",
+      "entradilla": "AWS y OpenAI anunciaron el 1 de diciembre, con Sam Altman subido al escenario junto al consejero delegado de AWS, Matt Garman, una ampliación de su alianza centrada en seguridad: modelos de la familia GPT-6 Cyber llegan a Amazon Bedrock, equipos conjuntos de ingenieros ayudarán a los clientes a desplegar IA de forma segura, y OpenAI financiará hasta 25 millones de dólares en créditos de AWS para clientes de sectores esenciales. Un día después, AWS anunció con Anthropic que los modelos Claude podrán instalarse, por primera vez, dentro de las propias instalaciones del cliente a través de sus «AWS AI Factories», pensadas para Gobiernos, banca y otros sectores con datos sensibles, con interesados como el turco Akbank o la brasileña Petrobras.",
+      "reaccion": "Ambas empresas de IA son, a la vez, clientas y rivales de Amazon: OpenAI y Anthropic compiten con los propios modelos y servicios de IA de AWS, pero dependen de su nube para entrenar e implantar los suyos. AWS insiste en que ni sus empleados ni Anthropic pueden acceder a los datos de los clientes que usan estas instalaciones; ninguna de las tres empresas ha revelado el precio de los nuevos servicios.",
+      "por_que_importa": "Que el mayor proveedor de nube del mundo refuerce en la misma semana sus lazos con sus dos principales clientes de IA generativa -y rivales- muestra hasta qué punto todo el sector depende hoy de la misma infraestructura, por mucho que luego compita por los mismos clientes finales.",
+      "foto": {
+        "archivo": "assets/fotos/data-center.webp",
+        "alt": "Centro de datos con servidores en pasillos iluminados",
+        "credito": "Foto: BalticServers.com · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "GeekWire",
+        "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+        "fecha": "1 dic 2026"
+      }
+    },
+    {
+      "seccion": "Regulación y Derecho",
+      "titular": "Un tribunal de apelaciones de EE. UU. revive, por 2 votos contra 1, la demanda de los medios Raw Story y AlterNet contra OpenAI por borrar los créditos de autoría de los artículos usados para entrenar ChatGPT",
+      "entradilla": "El Tribunal de Apelaciones del Segundo Circuito de EE. UU. falló el 4 de diciembre, por dos votos contra uno, que Raw Story y AlterNet sí tienen legitimación para demandar a OpenAI, revirtiendo la desestimación de 2024. Los dos medios alegan que OpenAI eliminó deliberadamente la información de gestión de derechos -autor, medio y aviso de copyright- de miles de sus artículos al usarlos para entrenar los modelos detrás de ChatGPT, lo que sostienen que vulnera la ley estadounidense de derechos de autor digital (DMCA).",
+      "reaccion": "El juez Dennis Jacobs discrepó de sus dos colegas y habría mantenido archivado el caso, al considerar insuficiente el perjuicio alegado por los medios. El fallo no entra a valorar si OpenAI infringió realmente la ley -solo que los medios pueden intentar demostrarlo- y devuelve el caso al juzgado de Nueva York que tramita la mayoría de los pleitos de derechos de autor contra la empresa. OpenAI no se ha pronunciado públicamente sobre la decisión.",
+      "por_que_importa": "El caso no decide todavía nada sobre el fondo, pero reabre una vía legal -la manipulación de los créditos de autoría, no solo la copia del texto- que, si prospera, podría aplicarse a otros muchos medios que alegan lo mismo contra distintas empresas de IA.",
+      "foto": {
+        "archivo": "assets/fotos/biblioteca.webp",
+        "alt": "Estanterías de una biblioteca",
+        "credito": "Foto: MSwierenga · CC0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "TheWrap",
+        "url": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fecha": "4 dic 2026"
+      }
+    },
+    {
+      "seccion": "Polémicas e irregularidades",
+      "titular": "TSMC y Samsung suspenden el envío de ciertos chips a clientes chinos como Baidu y ByteDance mientras tramitan permisos bajo una nueva norma de EE. UU. que cierra un resquicio del acceso remoto",
+      "entradilla": "TSMC y Samsung han pausado, según informó Financial Times a mediados de noviembre, el envío de determinados chips -incluidos algunos fabricados con procesos de 16 nanómetros o más avanzados- a clientes en China, entre ellos la filial de IA de Baidu, Kunlunxin, y la propietaria de TikTok, ByteDance, mientras tramitan las licencias de exportación que exige una nueva norma estadounidense. La norma, en vigor desde finales de noviembre, elimina la excepción que permitía enviar sin licencia chips fabricados para usos distintos a la IA, como los teléfonos móviles, cuando antes se producían fuera de EE. UU. con tecnología estadounidense.",
+      "reaccion": "Un portavoz del Departamento de Comercio describió la medida como una aclaración de las normas de exportación vigentes desde 2023, no como una restricción nueva. Los envíos ya en tránsito pueden completarse en los términos anteriores hasta el 21 de diciembre; ni TSMC ni Samsung han detallado públicamente cuántos pedidos se han visto afectados ni cuándo esperan recibir las licencias pendientes.",
+      "por_que_importa": "La norma busca cerrar la vía por la que empresas chinas accedían a chips avanzados de IA alojados en centros de datos fuera de China, pero de paso complica también el comercio de chips para productos de consumo, lo que ilustra lo difícil que resulta separar en la práctica el control a la IA del resto del comercio de semiconductores.",
+      "foto": {
+        "archivo": "assets/fotos/shanghai.webp",
+        "alt": "Vista panorámica de Shanghái",
+        "credito": "Foto: King of Hearts · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "TrendForce",
+        "url": "https://trendforce.com/news/2026/11/20/news-tsmc-samsung-reportedly-pause-china-consumer-chip-shipments-under-new-u-s-rules-16nm-orders-affected",
+        "fecha": "20 nov 2026"
+      }
+    },
+    {
+      "seccion": "Impacto en el mundo",
+      "titular": "Meta restringe en Instagram y Facebook el alcance del contenido hiperrealista generado con IA que no lleve la etiqueta obligatoria",
+      "entradilla": "Meta anunció el 2 de diciembre que Instagram dejará de recomendar a nuevas audiencias el contenido fotorrealista -imagen, vídeo o audio- generado o alterado con IA que no incluya la etiqueta de transparencia obligatoria, y que los perfiles que reincidan en no etiquetarlo tampoco aparecerán en las recomendaciones. La plataforma avisará además a quienes publican, antes de subir el contenido, si detecta en el archivo marcas técnicas de generación por IA, y sustituye en las páginas de Facebook la etiqueta «creador de IA» por «página generada con IA».",
+      "reaccion": "Según la propia Meta, las etiquetas en sí no reducen el alcance de una publicación; lo que penaliza es no ponerlas cuando corresponde. El dibujo estilizado, las caricaturas o los retoques menores con IA quedan fuera de la obligación de etiquetar. Quienes añaden la etiqueta que faltaba recuperan la posibilidad de ser recomendados, y pueden pedir revisión si creen que Instagram se ha equivocado.",
+      "por_que_importa": "Es una de las medidas más concretas que ha tomado hasta ahora una gran red social para penalizar -no solo marcar- el contenido realista hecho con IA que oculta su origen, justo cuando crece la preocupación por la cantidad de «slop» y desinformación visual que circula sin aviso.",
+      "foto": {
+        "archivo": "assets/fotos/ciudad-noche.webp",
+        "alt": "Luces de una ciudad de noche",
+        "credito": "Foto: formulanone · CC BY-SA 2.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "fecha": "2 dic 2026"
+      }
+    },
+    {
+      "seccion": "Regulación y Derecho",
+      "titular": "La nueva directiva europea de responsabilidad por productos defectuosos, que entra en vigor hoy 9 de diciembre en toda la UE, incluye por primera vez al software y a los sistemas de IA",
+      "entradilla": "Los Estados miembros de la Unión Europea tenían hasta hoy, 9 de diciembre, para trasponer a su legislación nacional la Directiva (UE) 2024/2853, que amplía las reglas europeas de responsabilidad civil por productos defectuosos -vigentes desde 1985- para incluir explícitamente el software y los sistemas de inteligencia artificial. A partir de ahora, quien desarrolle o modifique sustancialmente un sistema de IA puede ser considerado su «fabricante» a efectos legales y, por tanto, responder sin que la víctima tenga que demostrar negligencia, si el sistema causa un daño por ser defectuoso.",
+      "reaccion": "Firmas de abogados que siguen el proceso señalan que, a mediados de 2026, solo Hungría había completado la trasposición en plazo, mientras otros países -entre ellos Alemania, Países Bajos y Polonia- seguían tramitando sus propios anteproyectos y podrían no llegar a tiempo. La norma llega además después de que la Comisión Europea retirara su propuesta específica de directiva sobre responsabilidad por IA, por lo que esta directiva general de producto se convierte en la vía principal con la que un ciudadano europeo podrá reclamar por un daño causado por un sistema de IA.",
+      "por_que_importa": "Fija, por primera vez en la UE, quién responde legalmente cuando un sistema de IA causa un daño real -y en qué casos no hace falta demostrar culpa-, justo cuando la Unión ha ido aplazando por otro lado buena parte de las obligaciones más estrictas de su Reglamento de IA.",
+      "foto": {
+        "archivo": "assets/fotos/parlamento-europeo.webp",
+        "alt": "Hemiciclo del Parlamento Europeo en Estrasburgo",
+        "credito": "Foto: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "Pinsent Masons (Out-Law)",
+        "url": "https://www.pinsentmasons.com/out-law/analysis/revised-eu-product-liability-regime-expands-ai-software-providers",
+        "fecha": "9 dic 2026"
+      }
+    },
+    {
+      "seccion": "Impacto en el mundo",
+      "titular": "La Autoridad del Valle de Tennessee conecta a su red eléctrica el centro de datos de IA «Colossus 2» de SpaceX, al que Musk atribuye casi un gigavatio de potencia",
+      "entradilla": "La Tennessee Valley Authority (TVA) confirmó el 29 de noviembre que ha conectado a su red de alta tensión, a 500 kilovoltios, el campus de IA «Colossus 2» que SpaceX construye cerca de Memphis, con grandes baterías de almacenamiento in situ. Elon Musk afirmó en su red social X que la conexión añade casi un gigavatio de potencia adicional, una cifra que la propia TVA no ha confirmado.",
+      "reaccion": "Antes de esta conexión, el suministro de la eléctrica municipal de Memphis a los dos campus de SpaceX en el condado de Shelby no llegaba a 160 megavatios, muy por debajo de la cifra que Musk reclama ahora; el centro gemelo de Southaven, en Mississippi, ha funcionado hasta ahora en buena parte con sus propias turbinas de gas. Ni TVA ni SpaceX han explicado públicamente si abastecer a un cliente de este tamaño afecta a la capacidad de generación o a las tarifas del resto de usuarios de la red.",
+      "por_que_importa": "El episodio ilustra la rapidez con la que los grandes centros de datos de IA están forzando a ampliar la red eléctrica estadounidense, a menudo con cifras de consumo que solo confirma la propia empresa interesada, no el operador de la red.",
+      "foto": {
+        "archivo": "assets/fotos/red-electrica.webp",
+        "alt": "Torres de alta tensión de la red eléctrica al atardecer",
+        "credito": "Foto: Kkiefuik · CC BY 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "WSMV",
+        "url": "https://www.wsmv.com/2026/11/30/elon-musks-mega-data-center-west-tennessee-connects-tva-power-grid/",
+        "fecha": "30 nov 2026"
+      }
+    }
+  ],
+  "posturas": [
+    {
+      "quien": "Dennis Jacobs · juez del Tribunal de Apelaciones del Segundo Circuito (EE. UU.)",
+      "que": "Discrepó de sus dos colegas y habría mantenido archivada la demanda de Raw Story y AlterNet contra OpenAI, al considerar insuficiente el perjuicio legal alegado por los medios.",
+      "cuando": "4 dic 2026",
+      "fuente": "Cobertura del Segundo Circuito (TheWrap / Bloomberg Law)"
+    },
+    {
+      "quien": "Portavoz del Departamento de Comercio de EE. UU.",
+      "que": "Defendió la norma que obliga a TSMC y Samsung a pedir licencia para ciertos envíos de chips a China, presentándola como una aclaración de reglas de exportación vigentes desde 2023 y no como una restricción nueva.",
+      "cuando": "recogido el 20 nov 2026",
+      "fuente": "Financial Times (vía TrendForce)"
+    },
+    {
+      "quien": "Elon Musk · propietario de SpaceX y xAI",
+      "que": "Afirmó que la nueva conexión eléctrica de «Colossus 2» a la red de la Tennessee Valley Authority añade casi un gigavatio de potencia; la TVA no ha confirmado esa cifra, que queda sin confirmar.",
+      "cuando": "29 nov 2026",
+      "fuente": "Red social X de Elon Musk / cobertura de prensa (WSMV, TFTC)"
+    },
+    {
+      "quien": "Despachos de abogados que siguen la trasposición (Pinsent Masons, Jones Day)",
+      "que": "Señalan que, salvo Hungría, varios Estados miembros de la UE -entre ellos Alemania, Países Bajos y Polonia- seguían tramitando a mediados de 2026 sus leyes nacionales de responsabilidad por producto, y podrían no llegar a tiempo al plazo del 9 de diciembre.",
+      "cuando": "9 dic 2026",
+      "fuente": "Pinsent Masons (Out-Law) / Jones Day"
+    }
+  ],
+  "mercados": {
+    "intro": "Semana de nervios en los valores de IA: Nvidia sigue sin presentar su informe trimestral retrasado y acumula recortes de precio objetivo, mientras Broadcom publica hoy sus resultados del cuarto trimestre fiscal, con permiso de la demanda de chips de IA.",
+    "items": [
+      {
+        "empresa": "Nvidia",
+        "que": "Siguió bajo presión el lunes 8 de diciembre: UBS, Citigroup y Baird recortaron su precio objetivo a 170, 190 y 154 dólares respectivamente, en plena resaca por la comparecencia de Jensen Huang ante el Senado y con el informe trimestral retrasado aún sin presentar.",
+        "cuando": "7-8 dic 2026",
+        "fuente": "The Motley Fool"
+      },
+      {
+        "empresa": "Broadcom",
+        "que": "Presenta hoy, 9 de diciembre, los resultados de su cuarto trimestre fiscal. Antes de conocerse las cifras, la propia compañía había previsto unos ingresos de unos 34.800 millones de dólares, un 93% más que un año antes, impulsados por sus chips de IA.",
+        "cuando": "9 dic 2026",
+        "fuente": "Broadcom Inc. (aviso de resultados) / The Motley Fool"
+      }
+    ]
+  },
+  "datos_curiosos": [
+    "El informe «AI Goes Mainstream», publicado el 10 de noviembre por la Universidad de Stanford como parte de su estudio centenario sobre IA, admite en su propio texto que «este informe estará desactualizado para cuando lo leas».",
+    "Entre los primeros interesados en los nuevos «AWS AI Factories» de Amazon y Anthropic -que permiten usar los modelos Claude dentro de las instalaciones del propio cliente- figuran el banco turco Akbank y la petrolera brasileña Petrobras; la oferta exige comprometer al menos entre 5 y 10 megavatios de potencia."
+  ],
+  "glosario": {
+    "termino": "Información de gestión de derechos (CMI)",
+    "definicion": "Datos como el nombre del autor, el medio o el aviso de copyright que acompañan a una obra e identifican su origen. En EE. UU., eliminarla deliberadamente puede ser ilegal por sí mismo, aunque no se demuestre que se copió el texto entero, como alegan ahora Raw Story y AlterNet contra OpenAI."
+  }
+}
