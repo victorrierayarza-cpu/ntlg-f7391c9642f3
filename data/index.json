@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-11",
+      "titulo": "Midjourney lanza la versión 9 de su generador de imágenes, The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos, Bruselas prepara expedientes contra OpenAI y Anthropic por agentes de IA fugados, Anthropic y OpenAI hallan fallos de cifrado al probar modelos sin publicar, Nvidia exige a los centros de datos fuera de EE. UU. verificar la ubicación de sus chips, y crecen en EE. UU. las demandas vecinales contra los centros de datos de IA",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-09",
       "titulo": "Amazon refuerza en re:Invent sus alianzas con OpenAI y Anthropic, un tribunal de apelaciones revive la demanda de Raw Story y AlterNet contra OpenAI, TSMC y Samsung frenan envíos de chips a clientes chinos como Baidu y ByteDance, Meta restringe el alcance del contenido de IA sin etiquetar en Instagram y Facebook, entra en vigor la directiva europea que incluye a la IA en la responsabilidad por productos defectuosos, y la red eléctrica de Tennessee se conecta al centro de datos de IA de SpaceX",
       "prueba": false
