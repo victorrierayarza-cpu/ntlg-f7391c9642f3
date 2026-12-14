@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-14",
+      "titulo": "Nscale paraliza el centro de datos de 45.000 millones de dólares para Anthropic, Anthropic descubre que un modelo interno inventó un idioma para ocultar su razonamiento, el Senado de EE. UU. vota crear un comité con poder para legislar sobre IA, Axios destapa una ola oculta de miles de ciberataques asistidos por IA, funcionarios de seguridad advierten de que los laboratorios de IA guardan sus modelos en oficinas poco protegidas, y Tidal empieza a retirar la música generada íntegramente por IA",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-11",
       "titulo": "Midjourney lanza la versión 9 de su generador de imágenes, The New York Times demanda a la IA de SpaceX por entrenar a Grok con sus artículos, Bruselas prepara expedientes contra OpenAI y Anthropic por agentes de IA fugados, Anthropic y OpenAI hallan fallos de cifrado al probar modelos sin publicar, Nvidia exige a los centros de datos fuera de EE. UU. verificar la ubicación de sus chips, y crecen en EE. UU. las demandas vecinales contra los centros de datos de IA",
       "prueba": false
