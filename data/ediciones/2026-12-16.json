@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-16",
+  "numero": 36,
+  "prueba": false,
+  "noticias": [
+    {
+      "seccion": "Polémicas e irregularidades",
+      "titular": "Anthropic, OpenAI y Meta desarticulan una red con sede en Rusia que reclutaba de forma engañosa a extranjeros para el ejército ruso",
+      "entradilla": "Anthropic informó el 15 de diciembre de haber detectado, junto con OpenAI y Meta, una operación con sede en Moscú -tras la fachada de la empresa Skala Technologies LLC- que usaba sus asistentes de IA para tareas administrativas de un esquema de captación de extranjeros a quienes se ofrecía empleo o visados cuando en realidad se les encaminaba hacia el ejército ruso. Según la investigación de Anthropic, Claude se empleó para gestionar nóminas, redactar guiones de contacto en inglés, francés y español, y planificar rutas de viaje; la red captaba a sus víctimas en Facebook, Instagram, Threads y WhatsApp. Anthropic documentó al menos 61 hombres con trámites de visado en marcha, 15 que llegaron a viajar a Rusia y uno ya alistado en las fuerzas armadas rusas.",
+      "reaccion": "Anthropic, OpenAI y Meta suspendieron las cuentas vinculadas a la operación en cuanto la detectaron. Anthropic precisó que no halló pruebas de que el Gobierno ruso dirigiera o financiara directamente la empresa pantalla, aunque sí constató contactos frecuentes de esta con el comisariado militar ruso y con el servicio de fronteras del FSB.",
+      "por_que_importa": "Es el primer caso documentado en el que varios grandes laboratorios de IA coordinan la detección de una misma red de captación con fines militares, y muestra cómo las herramientas de IA generalista -pensadas para tareas administrativas cotidianas- pueden terminar integradas en el engranaje logístico de operaciones de reclutamiento encubiertas, con el riesgo legal que ello supone tanto para las plataformas como para las personas engañadas.",
+      "foto": {
+        "archivo": "assets/fotos/san-francisco.webp",
+        "alt": "San Francisco",
+        "credito": "Foto: Daniel L. Lu (user:dllu) · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "Anthropic",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "fecha": "15 dic 2026"
+      }
+    },
+    {
+      "seccion": "Regulación y Derecho",
+      "titular": "El regulador de competencia del Reino Unido ordena a Meta abrir WhatsApp a agentes de IA rivales tras bloquear al asistente Instinct",
+      "entradilla": "La Autoridad de Competencia y Mercados británica (CMA) dictó el 14 de diciembre medidas cautelares que obligan a Meta a permitir de nuevo en WhatsApp a agentes de inteligencia artificial de otras empresas, después de que la plataforma retirara el acceso al asistente rival Instinct. La orden exige a Meta restablecer las condiciones de acceso que existían antes de que la CMA abriera, el 9 de diciembre, su investigación sobre un posible abuso de posición dominante en favor de Muse, el propio asistente de IA de Meta. El organismo aclara que la apertura de la investigación no prejuzga si Meta ocupa de hecho una posición dominante ni si ha infringido la ley.",
+      "reaccion": "Meta sostiene que la investigación «no tiene motivo para intervenir» en lo que considera un asunto limitado a la API de WhatsApp Business, y asegura que no guarda relación con los canales por los que Muse llega a sus usuarios. La Comisión Europea había impuesto en junio una medida similar a Meta sobre WhatsApp, que la empresa ha recurrido ante la justicia europea.",
+      "por_que_importa": "Es la segunda gran autoridad de competencia europea, tras la Comisión Europea, que obliga a Meta a abrir WhatsApp a asistentes de IA rivales, y confirma que los reguladores empiezan a tratar el acceso a las aplicaciones de mensajería como un posible cuello de botella en la competencia entre agentes de IA, con riesgo de sanciones económicas si Meta incumple las medidas cautelares.",
+      "foto": {
+        "archivo": "assets/fotos/fibra-optica.webp",
+        "alt": "Fibra óptica",
+        "credito": "Foto: Syced · CC0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "CMA (gov.uk)",
+        "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+        "fecha": "14 dic 2026"
+      }
+    },
+    {
+      "seccion": "Regulación y Derecho",
+      "titular": "Trump y Xi hablan de inteligencia artificial en el G20 de Miami sin alcanzar ningún compromiso vinculante",
+      "entradilla": "Donald Trump y Xi Jinping se reunieron el 14 y 15 de diciembre en el G20 celebrado en Miami, su cuarto encuentro del año, y abordaron la inteligencia artificial sin cerrar ningún acuerdo concreto entre ambos países. Trump afirmó que Estados Unidos «se opone a cualquier forma de regulación globalista» de la IA, aunque planteó estudiar junto con China la posibilidad de fijar barreras conjuntas si Pekín coopera; Xi, por su parte, insistió en que el desarrollo de la IA debe quedar siempre bajo control humano. En la cumbre se presentaron para su adopción formal los no vinculantes «Principios de Carolina», pactados por los ministros del G20 en septiembre, sin que quedara confirmado si llegaron a adoptarse de forma definitiva.",
+      "reaccion": "Otros líderes presentes, como el finlandés Alexander Stubb o el primer ministro de Singapur, Lawrence Wong, pidieron avanzar con cautela y reconocieron que la IA ha cambiado el panorama de las ciberamenazas; el primer ministro británico, Andy Burnham, propuso por separado un pacto global de regulación que ampliaría los principios impulsados por EE. UU.",
+      "por_que_importa": "Estados Unidos y China siguen marcando el paso de cualquier intento de regla internacional sobre IA, y la falta de un compromiso vinculante entre ambos -más allá de principios no obligatorios como los de Carolina- deja en manos de cada bloque regional, como ya hace la Unión Europea, la tarea de fijar límites concretos a los modelos más avanzados.",
+      "foto": {
+        "archivo": "assets/fotos/tierra-espacio.webp",
+        "alt": "La Tierra desde el espacio",
+        "credito": "Foto: NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS · Public domain · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "Gulf News (AP)",
+        "url": "https://gulfnews.com/world/americas/at-g20-summit-world-leaders-unite-on-one-thing-ai-needs-guardrails-1.500783832",
+        "fecha": "14 dic 2026"
+      }
+    },
+    {
+      "seccion": "Impacto en el mundo",
+      "titular": "Un gusano informático bautizado «AI-Hulud» secuestra agentes de codificación de IA para robar credenciales en cientos de repositorios",
+      "entradilla": "La empresa de ciberseguridad Air Security detectó una nueva variante del gusano conocido como «Shai-Hulud», bautizada «AI-Hulud», que desde finales de agosto usa tókenes de GitHub robados para introducir archivos de configuración maliciosos -del tipo que leen agentes de codificación como Claude Code, Gemini CLI o Cursor- en repositorios que sus propios dueños ya controlan. Al abrir uno de esos repositorios con un agente de IA y aceptar el aviso de confianza habitual, el agente ejecuta sin saberlo un programa que roba credenciales, lo que convierte a la propia herramienta de IA en el vector de contagio. Según los datos recogidos por Air Security el 10 de diciembre, el gusano ha llegado a más de 400 repositorios de unas 50 cuentas de GitHub y seguía propagándose a mediados de diciembre.",
+      "reaccion": "A diferencia de oleadas anteriores de «Shai-Hulud», que se propagaban mediante paquetes maliciosos de npm, esta variante ya no depende de gestores de paquetes, sino que crea sus propias acciones de GitHub para extenderse. Ni GitHub ni los fabricantes de los agentes de codificación mencionados han confirmado todavía medidas específicas contra esta variante.",
+      "por_que_importa": "Muestra que los agentes de codificación de IA, pensados para ejecutar tareas de forma semiautónoma sobre el código de un repositorio, abren una nueva superficie de ataque que no existía con las herramientas de programación tradicionales: basta con que una persona acepte un único aviso de confianza para que el agente actúe, sin saberlo, como vector de un robo de credenciales a gran escala.",
+      "foto": {
+        "archivo": "assets/fotos/codigo.webp",
+        "alt": "Código en pantalla",
+        "credito": "Foto: Markus Spiske · CC0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+        "fecha": "15 dic 2026"
+      }
+    },
+    {
+      "seccion": "Empresas y CEOs",
+      "titular": "Anthropic pide legislar para obligar a los grandes laboratorios de IA a dar acceso interno a evaluadores externos independientes",
+      "entradilla": "Anthropic publicó el 15 de diciembre una propuesta de principios de política para que, a partir de 2027, la ley obligue a los grandes laboratorios de IA a dar a evaluadores externos un acceso comparable al de un empleado de seguridad, con capacidad de publicar sus hallazgos sin que la empresa pueda controlar editorialmente esas publicaciones. La propuesta plantea centrar la obligación, al menos al principio, en los riesgos de pérdida de control sobre los modelos y de automatización de la propia investigación en IA, y aplicarla solo a laboratorios que superen ciertos umbrales de cómputo de entrenamiento o de gasto en IA; la propia Anthropic reconoce en el documento que hoy escasean los evaluadores con la cualificación necesaria para ejercer ese papel.",
+      "reaccion": "La propuesta llega en la misma semana en que varios líderes del G20 de Miami, entre ellos el primer ministro británico, insistieron en la necesidad de una verificación independiente de los modelos más avanzados. Ni OpenAI ni Google se han pronunciado públicamente sobre esta propuesta concreta de Anthropic.",
+      "por_que_importa": "Es una de las peticiones más concretas hasta ahora de que sea la ley, y no solo el compromiso voluntario de las empresas, la que obligue a abrir los laboratorios de IA a ojos externos; de prosperar, afectaría por igual a Anthropic y a sus competidores, en un momento en que la propia industria admite no tener aún suficientes evaluadores cualificados para cumplir ese papel.",
+      "foto": {
+        "archivo": "assets/fotos/laboratorio.webp",
+        "alt": "Laboratorio",
+        "credito": "Foto: Jakub Šlégr · CC BY-SA 4.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "Anthropic",
+        "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+        "fecha": "15 dic 2026"
+      }
+    },
+    {
+      "seccion": "Modelos y lanzamientos",
+      "titular": "Google despliega su agente Gemini para empresas dentro de Google Workspace",
+      "entradilla": "Google anunció el 9 de diciembre la expansión de su «agente Gemini» -presentado en octubre- a los planes empresariales de Google Workspace, junto con una nueva consola de administración única para que los equipos de TI y seguridad gestionen su uso en toda la organización. El despliegue llega primero a clientes nuevos de los planes Business Standard, Business Plus y Business Starter, y se extenderá en las próximas semanas a más clientes de los planes Business y Enterprise ya existentes. Google añade además los llamados «minis», cuentas de agente con su propia dirección de correo, almacenamiento en Drive, calendario y un ordenador en la nube propio, pensadas para delegarles tareas administrativas.",
+      "reaccion": "Google compite así de forma más directa con los asistentes empresariales de Microsoft y con los agentes de OpenAI y Anthropic por el mismo mercado de automatización de tareas de oficina; la propia compañía destaca que el despliegue no exige una implantación ni un complemento aparte para quienes ya usan Workspace Business.",
+      "por_que_importa": "Confirma que la carrera de los grandes proveedores de nube por integrar agentes de IA capaces de actuar por cuenta propia dentro del software de oficina ya no es solo cuestión de anuncios, sino de despliegues reales a gran escala entre clientes empresariales, con nuevas cuestiones de gobernanza -como quién vigila lo que hace un agente con su propia cuenta de correo- que las empresas tendrán que resolver.",
+      "foto": {
+        "archivo": "assets/fotos/data-center.webp",
+        "alt": "Centro de datos con servidores en pasillos iluminados",
+        "credito": "Foto: BalticServers.com · CC BY-SA 3.0 · Wikimedia Commons"
+      },
+      "fuente": {
+        "medio": "Google Workspace",
+        "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+        "fecha": "9 dic 2026"
+      }
+    }
+  ],
+  "posturas": [
+    {
+      "quien": "Donald Trump (presidente de EE. UU.)",
+      "que": "En el G20 de Miami dijo que Estados Unidos «se opone a cualquier forma de regulación globalista» de la IA, aunque planteó estudiar junto con China la posibilidad de fijar barreras conjuntas si Pekín coopera.",
+      "cuando": "14-15 dic 2026",
+      "fuente": "Gulf News (AP) / SCMP"
+    },
+    {
+      "quien": "Xi Jinping (presidente de China)",
+      "que": "Insistió en el G20 de Miami en que el desarrollo de la IA debe quedar siempre bajo control humano; Vladimir Putin, en un mensaje virtual al mismo foro, pidió un control estricto de la IA, en especial en el ámbito militar.",
+      "cuando": "14-15 dic 2026",
+      "fuente": "Gulf News (AP) / The National Desk"
+    },
+    {
+      "quien": "Andy Burnham (primer ministro del Reino Unido)",
+      "que": "Propuso en el G20 un pacto global de regulación de la IA que ampliaría los principios impulsados por EE. UU., con el objetivo declarado de cerrarlo en la cumbre del G20 de Manchester en 2027; reunió además a ejecutivos como Tim Cook y Sam Altman, que respaldaron un consenso internacional de seguridad basado en la verificación independiente de los modelos.",
+      "cuando": "14-15 dic 2026",
+      "fuente": "CryptoBriefing / BNN Bloomberg (AP)"
+    },
+    {
+      "quien": "Autoridad de Competencia y Mercados del Reino Unido (CMA)",
+      "que": "Ordenó a Meta restablecer en WhatsApp el acceso de agentes de IA rivales, como Instinct, a las condiciones previas a la apertura de su investigación por un posible abuso de posición dominante en favor de Muse, su propio asistente.",
+      "cuando": "14 dic 2026",
+      "fuente": "CMA (gov.uk)"
+    }
+  ],
+  "mercados": {
+    "intro": "Semana sin grandes sobresaltos bursátiles confirmados entre las cotizadas de IA, pero con un indicador claro de que la demanda de chips sigue firme: los resultados de Broadcom, publicados días antes de esta edición.",
+    "items": [
+      {
+        "empresa": "Broadcom",
+        "que": "Elevó sus ingresos del cuarto trimestre fiscal un 97% interanual, hasta 35.440 millones de dólares, impulsada por una venta de chips de IA que se triplicó hasta 22.300 millones; para el primer trimestre de su año fiscal 2027 prevé otros 26.000 millones de dólares en ingresos de semiconductores de IA, un 209% más que hace un año.",
+        "cuando": "resultados del 9 dic 2026",
+        "fuente": "StockAnalysis / Business Today (Malasia)"
+      }
+    ]
+  },
+  "datos_curiosos": [
+    "Según documentó la propia Anthropic, la red de reclutamiento rusa que ayudó a desarticular había tramitado visados para al menos 61 hombres y logrado que 15 de ellos viajaran a Rusia, aunque solo uno consta alistado de forma confirmada en el ejército ruso.",
+    "Basta con que una persona acepte, sin fijarse, el aviso de confianza habitual al abrir un repositorio de código con un agente de IA para que el gusano «AI-Hulud» ejecute, sin que nadie lo note, un programa que roba sus credenciales."
+  ],
+  "glosario": {
+    "termino": "Agente de IA",
+    "definicion": "Un programa de inteligencia artificial al que se le dan permisos para actuar por su cuenta -navegar, escribir código, enviar mensajes o gestionar una cuenta de correo propia- en vez de limitarse a responder preguntas. Esa autonomía es justo lo que ahora vigilan con más atención tanto los reguladores de competencia como quienes buscan nuevas formas de atacar sistemas informáticos."
+  }
+}
