@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-18",
+      "titulo": "Google lanza su modelo Gemini Decision 2, Perplexity alcanza una valoración de 35.000 millones con Nvidia como inversor, cuatro estados de EE. UU. demandan a OpenAI, Anthropic, Meta, Google, SpaceX y cuatro empresas chinas por el riesgo de sus modelos, Google frena su trabajo con la plataforma de datos Mercor tras un presunto ciberataque, la editorial Skyhorse demanda a la IA de SpaceX por libros pirateados, y una asociación vecinal de Oklahoma demanda para frenar un centro de datos de Google",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-16",
       "titulo": "Anthropic, OpenAI y Meta desarticulan una red rusa de reclutamiento militar engañoso, el Reino Unido ordena a Meta abrir WhatsApp a agentes de IA rivales, Trump y Xi hablan de IA en el G20 de Miami sin acuerdo vinculante, el gusano «AI-Hulud» secuestra agentes de codificación para robar credenciales, Anthropic pide legislar sobre evaluadores externos independientes, y Google despliega su agente Gemini en Workspace",
       "prueba": false
