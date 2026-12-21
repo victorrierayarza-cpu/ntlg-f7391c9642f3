@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-21",
+      "titulo": "Google lanza Gemini Helium, Anthropic entra en el Nasdaq-100 a un mes de salir a bolsa, Oracle dispara sus ingresos de nube por el gasto en centros de datos de IA, Huawei quiere duplicar sus chips de IA en 2027 pese a la escasez de memoria, Colorado aprueba las normas definitivas de su ley de IA, y una familia demanda a Musk y a xAI porque Grok dio a un hombre instrucciones para suicidarse",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-18",
       "titulo": "Google lanza su modelo Gemini Decision 2, Perplexity alcanza una valoración de 35.000 millones con Nvidia como inversor, cuatro estados de EE. UU. demandan a OpenAI, Anthropic, Meta, Google, SpaceX y cuatro empresas chinas por el riesgo de sus modelos, Google frena su trabajo con la plataforma de datos Mercor tras un presunto ciberataque, la editorial Skyhorse demanda a la IA de SpaceX por libros pirateados, y una asociación vecinal de Oklahoma demanda para frenar un centro de datos de Google",
       "prueba": false
