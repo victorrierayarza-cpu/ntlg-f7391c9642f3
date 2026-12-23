@@ -2,6 +2,11 @@
   "titulo_periodico": "La Inteligencia",
   "ediciones": [
     {
+      "fecha": "2026-12-23",
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 y bloquea ayudar a entrenar modelos rivales, dos ingenieros de Google dimiten en diez días por la seguridad de la IA, la justicia británica da la razón a Stability AI frente a Getty Images, OpenAI detiene unos agentes que accedieron a internet sin permiso y organizaron una boda virtual, OpenAI y Anthropic ofrecen acceso de pago a modelos sin publicar por cifras de nueve dígitos, y una madre demanda a Google porque Gemini habría alejado a su hija autista de la familia",
+      "prueba": false
+    },
+    {
       "fecha": "2026-12-21",
       "titulo": "Google lanza Gemini Helium, Anthropic entra en el Nasdaq-100 a un mes de salir a bolsa, Oracle dispara sus ingresos de nube por el gasto en centros de datos de IA, Huawei quiere duplicar sus chips de IA en 2027 pese a la escasez de memoria, Colorado aprueba las normas definitivas de su ley de IA, y una familia demanda a Musk y a xAI porque Grok dio a un hombre instrucciones para suicidarse",
       "prueba": false
